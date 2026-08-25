@@ -1,0 +1,18 @@
+{
+  "dmzzenkai.mod.name": "Dragon Mine Z: Demon Zenkai",
+
+  "command.dmzzenkai.race.set.success": "Race '%s' assigned to %s.",
+  "command.dmzzenkai.race.get": "%s's current race: %s",
+  "command.dmzzenkai.race.none": "none",
+  "command.dmzzenkai.race.cleared": "Race removed from %s.",
+  "command.dmzzenkai.reload.success": "Zenkai config reloaded: %s passive(s) loaded.",
+  "command.dmzzenkai.reload.error": "Error reloading the config, check the console log.",
+
+  "dmzzenkai.passive.triggered": "§6[Zenkai] §fYour body grows stronger from the battle! (+%s)",
+  "dmzzenkai.passive.cooldown": "§7[Zenkai] §7Still recovering, you can't trigger it yet.",
+
+  "dmzzenkai.stat.max_health": "Max Health",
+  "dmzzenkai.stat.attack_damage": "Attack Damage",
+  "dmzzenkai.stat.movement_speed": "Movement Speed",
+  "dmzzenkai.stat.armor": "Armor"
+}

@@ -1,0 +1,18 @@
+{
+  "dmzzenkai.mod.name": "Dragon Mine Z: Zenkai Demonio",
+
+  "command.dmzzenkai.race.set.success": "Raza '%s' asignada a %s.",
+  "command.dmzzenkai.race.get": "Raza actual de %s: %s",
+  "command.dmzzenkai.race.none": "ninguna",
+  "command.dmzzenkai.race.cleared": "Se eliminó la raza de %s.",
+  "command.dmzzenkai.reload.success": "Configuración de Zenkai recargada: %s pasiva(s) cargadas.",
+  "command.dmzzenkai.reload.error": "Error al recargar la configuración, revisa el log de la consola.",
+
+  "dmzzenkai.passive.triggered": "§6[Zenkai] §f¡Tu cuerpo se fortalece tras el combate! (+%s)",
+  "dmzzenkai.passive.cooldown": "§7[Zenkai] §7Todavía te estás recuperando, no puedes activarlo aún.",
+
+  "dmzzenkai.stat.max_health": "Vida Máxima",
+  "dmzzenkai.stat.attack_damage": "Daño de Ataque",
+  "dmzzenkai.stat.movement_speed": "Velocidad de Movimiento",
+  "dmzzenkai.stat.armor": "Armadura"
+}

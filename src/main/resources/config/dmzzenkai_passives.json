@@ -1,0 +1,31 @@
+{
+  "_comment_es": "Esto es una plantilla de ejemplo. En el juego se genera en config/dmzzenkai_passives.json. Para crear una pasiva nueva: copia un bloque completo dentro de 'passives', cambia 'id' por uno único y 'race' por la raza que quieras. No pueden existir dos pasivas con el mismo 'id'.",
+  "_comment_en": "This is a sample template. In-game it is generated at config/dmzzenkai_passives.json. To create a new passive: copy an entire block inside 'passives', change 'id' to a unique one and 'race' to the race you want. Two passives cannot share the same 'id'.",
+
+  "passives": [
+    {
+      "id": "demon_zenkai",
+      "race": "demon",
+      "enabled": true,
+      "trigger_health_percent": 0.2,
+      "cooldown_ticks": 6000,
+      "max_health_bonus": 4.0,
+      "attack_damage_bonus": 1.0,
+      "movement_speed_bonus": 0.02,
+      "armor_bonus": 0.0,
+      "max_stacks": 20
+    },
+    {
+      "id": "demon_zenkai_ejemplo_copia",
+      "race": "demon",
+      "enabled": false,
+      "trigger_health_percent": 0.35,
+      "cooldown_ticks": 12000,
+      "max_health_bonus": 2.0,
+      "attack_damage_bonus": 0.5,
+      "movement_speed_bonus": 0.01,
+      "armor_bonus": 0.5,
+      "max_stacks": 10
+    }
+  ]
+}
